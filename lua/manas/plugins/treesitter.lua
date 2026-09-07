@@ -8,7 +8,7 @@ return {
 
         local ensure_installed = {
             "vimdoc", "javascript", "typescript", "cpp",
-            "java", "lua", "bash", "python",
+            "java", "lua", "bash", "python", "markdown",
         }
         
         local installed = require("nvim-treesitter").get_installed()
