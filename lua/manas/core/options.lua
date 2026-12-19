@@ -29,6 +29,7 @@ opt.scrolloff = 8
 g.netrw_browse_split = 0
 g.netrw_banner = 0
 g.netrw_winsize = 25
+g.ftplugin_sql_omni_key = "<C-z>"
 
 
 -- Search
