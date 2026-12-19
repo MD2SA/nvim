@@ -29,13 +29,14 @@ autocmd("FileType", {
     callback = function()
         local opt = vim.opt_local
 
-        opt.tabstop = 8
-        opt.softtabstop = 8
-        opt.shiftwidth = 8
+        opt.tabstop = 4
+        opt.softtabstop = 4
+        opt.shiftwidth = 4
         opt.expandtab = true
+        opt.shiftround = true
+        opt.textwidth = 120
         opt.cindent = true
-        opt.cinoptions = "g0,:0,N-s,(0"
-        opt.indentexpr = ""
+        opt.cinoptions = "g0,:0,N-s,(2"
     end,
 })
 
