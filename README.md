@@ -124,7 +124,6 @@ This configuration was created and tested on Linux. While the config itself shou
             ├── autotag.lua
             ├── cmp.lua
             ├── colors.lua
-            ├── editorconfig.lua
             ├── harpoon.lua
             ├── lsp.lua
             ├── telescope.lua
