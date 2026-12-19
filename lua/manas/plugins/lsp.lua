@@ -1,5 +1,31 @@
+local function eclipse_formatter()
+    return vim.fs.find("config/eclipse-formatter.xml", {
+        upward = true,
+        path = vim.fn.getcwd(),
+        type = "file",
+    })[1]
+end
+
+local jdtls = {
+    settings = {
+        java = {
+            saveActions = { organizeImports = true },
+        },
+    },
+}
+
+local formatter = eclipse_formatter()
+if formatter then
+    jdtls.settings.java.format = {
+        settings = {
+            url = formatter,
+            profile = "iskahoot",
+        },
+    }
+end
+
 local servers = {
-    jdtls = {},
+    jdtls = jdtls,
 
     lua_ls = {
         settings = {
